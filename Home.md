@@ -8,7 +8,7 @@ The scenario is simple: the owner (user) speak through a bluetooth headset conne
 
 ##Contents
 - [[How to configure JarvisPHP|How-to-configure]]
-- [[JarvisPHP's REST API|rest_api]]
+- [[JarvisPHP's REST API|JarvisPHP-Rest-API]]
 - [[How to write a plugin|how_to_write_a_plugin]]
   - [[How to use JarvisPHP static class|jarvisphp_static_class_api]]
 - [[How to write a TTS plugin|how_to_write_tts_plugin]]
