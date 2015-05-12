@@ -9,3 +9,8 @@ this is the setting for translations. Remember that this setting must be the suf
 define('_JARVIS_TTS', 'Espeak_tts');
 ```
 this is the setting for choosing the TTS plugin. Must be the name of the php class (and of course, the file's name) placed in `speakers` folder. The TTS plugin's name must be `name_tts.php`, for example `espeak_tts.php` or `google_tts.php`
+```php
+//Define system's name
+define('_SYSTEM_NAME','JarvisPhp');
+```
+This constant is used by plugins, for example `Info_plugin` answer to the first command with 'My name is `_SYSTEM_NAME`'.
