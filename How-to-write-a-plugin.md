@@ -5,13 +5,13 @@
 ```php
 class Echo_plugin implements JarvisPluginInterface{
     /**
-     * Priority of plugin
+     * Priority of the plugin
      * @var int  
      */
     var $priority = 3;
     
     /**
-     * the behaviour of plugin
+     * the behaviour of the plugin
      * @param string $command
      */
     function answer($command) {
