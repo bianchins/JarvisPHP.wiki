@@ -5,7 +5,7 @@
 ```php
 //TODO
 ```
-You can use [[JarvisPHP static functions|aaa]]inside your plugins.
+You can use [[JarvisPHP static functions|JarvisPHP-static-functions]] inside your plugins.
 * Create the translation folder called `language` under `Yourplugin_plugin` folder
 * Create one file for every languages called `Yourplugin_plugin_[language].php`, for example `Yourplugin_plugin_en.php` for english.
 * Edit it as below:
