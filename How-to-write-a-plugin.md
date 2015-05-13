@@ -15,13 +15,7 @@ class Echo_plugin implements JarvisPluginInterface{
      * @param string $command
      */
     function answer($command) {
-        if(JarvisSession::get('echo_not_first_passage')) {
-            JarvisTTS::speak($command);
-        } else {
-            JarvisSession::set('echo_not_first_passage',true);
-            JarvisPHP::getLogger()->debug('Answering to command: "'.$command.'"');
-            JarvisTTS::speak(JarvisLanguage::translate('let_s_play',get_called_class()));
-        }
+        //something to do
     }
     
     /**
@@ -38,7 +32,7 @@ class Echo_plugin implements JarvisPluginInterface{
      * @return boolean
      */
     function isLikely($command) {
-        return preg_match('/pattern matching regular expression/', $command);
+        return preg_match('/pattern matching regular expression to activate the plugin/', $command);
     }
     
     /**
