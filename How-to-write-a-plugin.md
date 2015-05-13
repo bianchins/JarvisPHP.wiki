@@ -8,7 +8,7 @@ The behaviour of the plugin is in the `answer` function.
 * Create a folder called `Yourplugin_plugin` under `plugins` folder. 
 * Under the `Yourplugin_plugin` folder, create a file called `Yourplugin_plugin.php` with the content
 ```php
-class Echo_plugin implements JarvisPluginInterface{
+class Yourplugin_plugin implements JarvisPluginInterface{
     /**
      * Priority of the plugin
      * @var int  
@@ -58,4 +58,8 @@ You can use [[JarvisPHP static functions|JarvisPHP-static-functions]] inside you
 $_lang['translation_index_sentence'] = 'A sentence in english';
 $_lang['another_translation_index_sentence'] = 'Another sentence in english';
 //and so on...
+```
+* Load the plugin at the startup, editing the `index.php` file and, in the Load plugin section, adding
+```php
+JarvisPHP::loadPlugin('Yourplugin_plugin');
 ```
