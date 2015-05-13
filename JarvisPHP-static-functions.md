@@ -16,3 +16,11 @@ This function gets the value of a variable (called `$name`) stored in Jarvis ses
 JarvisTTS::speak($sentence);
 ```
 This function simply use the TTS plugin you choosen in configuration file, making the system speaking the string `$sentence`.
+###Logging functions###
+JarvisPHP uses [Apache log4php](https://logging.apache.org/log4php/) for logging events. You can use:
+```php
+JarvisPHP::getLogger()->debug('Debug message');
+JarvisPHP::getLogger()->info('Information message');
+JarvisPHP::getLogger()->warn('Warning message');
+JarvisPHP::getLogger()->error('Error message');
+```
