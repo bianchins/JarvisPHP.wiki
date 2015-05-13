@@ -32,7 +32,7 @@ class Echo_plugin implements JarvisPluginInterface{
      * @return boolean
      */
     function isLikely($command) {
-        return preg_match('/pattern matching regular expression to activate the plugin/', $command);
+        return preg_match('/regular expression to activate the plugin/', $command);
     }
     
     /**
