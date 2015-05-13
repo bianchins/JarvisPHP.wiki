@@ -1,5 +1,10 @@
-#How to write a plugin#
+##How the plugin's system works##
+JarvisPHP choose the plugin to activate through a regular expression and a priority. Every plugins has a 
+`isLikely()` functions that execute the pattern matching and returns a boolean result, and a `$priority` variable that indicate the priority of the plugin over the others. Higher the priority, higher the possibilities for the plugin to be choosen.
 
+The behaviour of the plugin is in the `answer` function.
+
+##Write your own plugin##
 * Create a folder called `Yourplugin_plugin` under `plugins` folder. 
 * Under the `Yourplugin_plugin` folder, create a file called `Yourplugin_plugin.php` with the content
 ```php
