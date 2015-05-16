@@ -5,10 +5,17 @@ JarvisPHP choose the plugin to activate through a regular expression and a prior
 The behaviour of the plugin is in the `answer` function.
 
 ##Write your own plugin##
-* Create a folder called `Yourplugin_plugin` under `plugins` folder. 
+* Create a folder called `Yourplugin_plugin` under `Plugins` folder. 
 * Under the `Yourplugin_plugin` folder, create a file called `Yourplugin_plugin.php` with the content
 ```php
-class Yourplugin_plugin implements JarvisPluginInterface{
+namespace JarvisPHP\Plugins\Yourplugin_plugin;
+
+use JarvisPHP\core\JarvisSession;
+use JarvisPHP\core\JarvisPHP;
+use JarvisPHP\core\JarvisLanguage;
+use JarvisPHP\core\JarvisTTS;
+
+class Yourplugin_plugin implements \JarvisPHP\Core\JarvisPluginInterface {
     /**
      * Priority of the plugin
      * @var int  
