@@ -1,4 +1,5 @@
 If you want to write your own plugin, you can use a set of prebuilt functions that helps you to develop the plugin and to interact with JarvisPHP system.
+Remember: all core classes are in `JarvisPHP\Core` namespace.
 
 ###Session functions###
 ```php
