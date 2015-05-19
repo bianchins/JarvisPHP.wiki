@@ -28,6 +28,8 @@ class Yourplugin_plugin implements \JarvisPHP\Core\JarvisPluginInterface {
      */
     function answer($command) {
         //something to do
+        $response = new \JarvisPHP\Core\JarvisResponse('Answer of JarvisPHP', JarvisPHP::getRealClassName(get_called_class()), true);
+        $response->send();
     }
     
     /**
