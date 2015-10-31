@@ -10,6 +10,10 @@ This function sets a variable (called `$name`) with the value `$value` in Jarvis
 JarvisSession::get($name)
 ```
 This function gets the value of a variable (called `$name`) stored in Jarvis session.
+```php
+JarvisSession::terminate()
+```
+This function force a Jarvis session to be terminated.
 ###Text to speech functions###
 ```php
 JarvisTTS::speak($sentence);
