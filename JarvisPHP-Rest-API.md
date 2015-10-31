@@ -10,4 +10,6 @@ The second parameter (optional) is `tts`, used to force the tts (JarvisPhp will 
 I developed a Telegram Bot that "wrap" JarvisPhp and i use this parameter to force Jarvis to not use a tts (with None_tts) during a Telegram Bot session (i don't want JarvisPhp speaks something that should be written in a chat).
 
 If there are no errors, the API return always a `200` http code and a json response object like:
- {"answer":"Good morning, Sir. How may i help you?","success":true,"choosen_plugin":"Hello_plugin"}
+```
+{"answer":"Good morning, Sir. How may i help you?","success":true,"choosen_plugin":"Hello_plugin"}
+```
