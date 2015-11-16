@@ -19,6 +19,5 @@ And finally, from the root of JarvisPHP project folder, execute:
 php JarvisPHPBot.php
 ```
 ###How to collect Telegram Ids###
-You must add one or more ids to `allowedClietIdList.json`.
-
+Ok, we just saw that you must add one or more ids to `allowedClientIdList.json`.  
 But, How can you collect Telegram Ids? The answer is simple: when you chat with JarvisPHP Telegram Bot, you can initially only execute `/register` command. This command registers your chat id and stores it in `TelegramBot/registerIdLog.log`.
